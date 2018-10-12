@@ -1,6 +1,7 @@
 Unlike FMS or cheesy-arena, ThriftyField allows communication on all ports between teams' driverstations and robots. Although, some of the standard port mappings still apply.
 
 They are:
+
 | Protocol | Port | Type |
 | -------- | ---- | ---- |
 | UDP/TCP  | 1180 - 1190 | Camera Data |
