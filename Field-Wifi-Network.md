@@ -1,0 +1,1 @@
+In order to wireless connect displays, referee tablets, and the admin panel, the FMS's wifi network must be enabled.
