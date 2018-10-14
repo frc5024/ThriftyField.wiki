@@ -24,7 +24,7 @@ You will be presented with the nano editor. When you need to save your changes, 
 Go to the end of the first file that opens, then edit it so it looks like the following:
 ```
 interface wlan0
-    static ip_address=110.10.100.1/24
+    static ip_address=10.10.100.1/24
     nohook wpa_supplicant
 ```
 
