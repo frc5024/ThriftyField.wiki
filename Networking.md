@@ -23,6 +23,7 @@ The Open-Mesh AP that we use is the same one used on the robots. To set it up, u
  - Team: `100`
  - Robot Name: `FieldNet`
  - Password: `ThriftyField` (This can be changed)
+ - Firewall: (unchecked)
  - BW Limit: (unchecked)
 
 ## Static IP Addresses
