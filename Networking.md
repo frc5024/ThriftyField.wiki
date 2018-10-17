@@ -27,16 +27,7 @@ The Open-Mesh AP that we use is the same one used on the robots. To set it up, u
 
 ## Static IP Addresses
 The static addresses should be set as follows:
- - Router: `10.0.100.1`
- - FCI: `10.0.100.4`
- - FMB: `10.0.100.5`
+ - Router: `10.1.0.1`
+ - FCI: `10.1.0.4`
+ - FMB: `10.1.0.5`
  - Driverstations: Dynamic
-
-
-
-## Mdns reference
-| Address | Device |
-| ------- | ------ |
-| http://displaymngr.local | Display Manager |
-| http://fmb.local | Field Magement Board |
-| http://fms.local | Optional replacement for fmb.local |
