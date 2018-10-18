@@ -1,12 +1,14 @@
-Due to the face that the driverstation / fms protocol seems to change every year, we have decided to use our own client that hooks into driverstation by injecting keystrokes into it. 
+Due to the fact that the driverstation / fms protocol seems to change every year, we have decided to use our own client that hooks into driverstation by injecting keystrokes into it with a simple python script. 
 
-To enable: 
+These are the key commands:
+
+ - To enable: 
 `[]\`
 
-To disable: 
+ - To disable: 
 `<ENTER>`
 
-To E-stop: 
+ - To E-stop: 
 `<SPACE>`
 
 ## Source
