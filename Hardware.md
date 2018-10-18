@@ -8,3 +8,4 @@ The main goal of ThriftyField is to have the lowest possible hardware cost while
 | A chromebook + projector / tv | Audience Display | (Free for us) | Connects to the Display Manager and projects the audience display for people to see |
 | Linksys SRW208 | Network Switch | $189 | Each device connects through this switch. Details are outlined on the [Networking](https://github.com/frc5024/ThriftyField/wiki/Networking) page. |
 | Open-Mesg OM5P-AN | Wifi AP | $135 | Every display and ref panel connects to the fmb's server via the wifi network produced by this router |
+|  | Total Cost: | $428 |  |
