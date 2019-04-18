@@ -18,5 +18,5 @@ Another thing that sets ThriftyField apart is, it does not collect telemetry dat
 
 | Protocol | Port | Type |
 | -------- | ---- | ---- |
-| UDP | 1121 | For sending json data to the driverstations about states |
+| UDP | 1121 | For sending data to the driverstations about states |
 | TCP | 1750 | Driverstations attempt to open tcp connections to FMS on this port to notify FMS that they are ready to connect | 
