@@ -3,7 +3,7 @@ Every field device connects through either the Network Switch, or the [Field Wif
 ## Connecting the hardware
 The current hardware setup looks like this:
 ```
-Open-Mesh AP         FMB
+Open-Mesh AP     Field Computer
     |                 |
     +-Network Switch--+
       |||   |||
@@ -16,19 +16,13 @@ Red 2--------+|
 Red 3---------+
 ```
 
-Plug port 1 of the Open-Mesh AP into port 1 of the network switch. Plug the FMB into port 2 of the switch. Plug the FCI into port 2 of the Open-Mesh AP. All alliance stations plug in to the remaining ports on the network switch.
+Plug port 1 of the Open-Mesh AP into port 1 of the network switch. Plug the Field computer into port 2 of the Open-Mesh AP. All alliance stations plug in to the remaining ports on the network switch.
 
 ## Setting up the Open-Mesh AP
-The Open-Mesh AP that we use is the same one used on the robots. To set it up, use the **FRC Radio Configuration Utility** with the following settings:
- - Team: `100`
- - Robot Name: `FieldNet`
- - Password: `ThriftyField` (This can be changed)
- - Firewall: (unchecked)
- - BW Limit: (unchecked)
+The Open-Mesh AP that we use is the same one used on the robots. To set it up, use the Open-Mesh firmware utility to install OpenWRT on it.
 
 ## Static IP Addresses
 The static addresses should be set as follows:
- - Router: `10.1.0.1`
- - FCI: `10.1.0.4`
- - FMB: `10.1.0.5`
+ - Router: `10.0.100.1`
+ - FMB: `10.0.100.5`
  - Driverstations: Dynamic
